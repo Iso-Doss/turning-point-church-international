@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Turning Point Church International//Cotonou//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:culte-communion-2026-12-03@tpci-cotonou
+DTSTAMP:20261130T070000Z
+DTSTART:20261203T173000Z
+DTEND:20261203T193000Z
+SUMMARY:TPCI – Sainte Cène : la mort de la racine / Holy Communion: The Death of the Root
+DESCRIPTION:Sainte Cène – Holy Communion. Matthieu / Matthew 3:10.
+LOCATION:Auditorium International TPCI\, Quartier Irédé\, Akpakpa\, Cotonou\, Bénin
+END:VEVENT
+END:VCALENDAR

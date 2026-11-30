@@ -28,6 +28,8 @@ export const CHURCH = {
   // (src: 'galerie/nom-du-fichier.jpg'). Sans « src », un cadre vide s'affiche.
   // album : 'cultes', 'evenements' ou 'vie'. « src » peut aussi être { fr, en } (image différente selon la langue).
   gallery: [
+    { src: { fr: 'evenements/culte-mardi-2026-12-01-fr.jpg', en: 'evenements/culte-mardi-2026-12-01-en.jpg' }, album: 'cultes', caption: { fr: 'Culte du mardi 1er décembre 2026 : « L’ancienne marmite à eau de la maison paternelle sera brisée »', en: 'Tuesday Service, 1st December 2026: “The Old Water Pot of My Father’s House Shall Be Broken”' } },
+    { src: { fr: 'evenements/culte-communion-2026-12-03-fr.jpg', en: 'evenements/culte-communion-2026-12-03-en.jpg' }, album: 'cultes', caption: { fr: 'Sainte Cène du 3 décembre 2026 : « La mort de la racine »', en: 'Holy Communion, 3rd December 2026: “The Death of the Root”' } },
     { src: { fr: 'evenements/culte-mardi-2026-11-24-fr.jpg', en: 'evenements/culte-mardi-2026-11-24-en.jpg' }, album: 'cultes', caption: { fr: 'Culte d’enseignement du 24 novembre 2026 : « Il y aura assurément une fin »', en: 'Teaching Service, 24th November 2026: “Surely There Will Be an End”' } },
     { src: { fr: 'evenements/culte-communion-2026-11-26-fr.jpg', en: 'evenements/culte-communion-2026-11-26-en.jpg' }, album: 'cultes', caption: { fr: 'Sainte Cène du 26 novembre 2026 : « La détresse ne surgira pas une seconde fois »', en: 'Holy Communion, 26th November 2026: “Affliction Shall Not Rise the Second Time”' } },
     { src: { fr: 'evenements/culte-dimanche-2026-11-29-fr.jpg', en: 'evenements/culte-dimanche-2026-11-29-en.jpg' }, album: 'cultes', caption: { fr: 'Culte d’adoration du 29 novembre 2026 : « Remporter la guerre contre la pauvreté »', en: 'Worship Service, 29th November 2026: “Winning the War Against Poverty”' } },
@@ -47,17 +49,19 @@ export const CHURCH = {
   // les suivants sous « Aussi cette semaine ». Chaque culte disparaît tout seul après `until`.
   // Pour la semaine suivante : remplacer cette liste, et les textes dans CONTENT.*.nextService.items.
   nextServices: [
-    { id: 'mardi', until: '2026-11-24T20:00:00Z', image: { fr: 'evenements/culte-mardi-2026-11-24-fr.jpg', en: 'evenements/culte-mardi-2026-11-24-en.jpg' },
-      flyer: { fr: 'documents/flyer-culte-mardi-2026-11-24-fr.pdf', en: 'documents/flyer-culte-mardi-2026-11-24-en.pdf' }, calendar: 'evenements/culte-mardi-2026-11-24.ics' },
-    { id: 'jeudi', until: '2026-11-26T20:00:00Z', image: { fr: 'evenements/culte-communion-2026-11-26-fr.jpg', en: 'evenements/culte-communion-2026-11-26-en.jpg' },
-      flyer: { fr: 'documents/flyer-culte-communion-2026-11-26-fr.pdf', en: 'documents/flyer-culte-communion-2026-11-26-en.pdf' }, calendar: 'evenements/culte-communion-2026-11-26.ics' },
-    { id: 'dimanche', until: '2026-11-29T11:00:00Z', image: { fr: 'evenements/culte-dimanche-2026-11-29-fr.jpg', en: 'evenements/culte-dimanche-2026-11-29-en.jpg' },
-      flyer: { fr: 'documents/flyer-culte-dimanche-2026-11-29-fr.pdf', en: 'documents/flyer-culte-dimanche-2026-11-29-en.pdf' }, calendar: 'evenements/culte-dimanche-2026-11-29.ics' },
+    { id: 'mardi', until: '2026-12-01T20:00:00Z', image: { fr: 'evenements/culte-mardi-2026-12-01-fr.jpg', en: 'evenements/culte-mardi-2026-12-01-en.jpg' },
+      flyer: { fr: 'documents/flyer-culte-mardi-2026-12-01-fr.pdf', en: 'documents/flyer-culte-mardi-2026-12-01-en.pdf' }, calendar: 'evenements/culte-mardi-2026-12-01.ics' },
+    { id: 'jeudi', until: '2026-12-03T20:00:00Z', image: { fr: 'evenements/culte-communion-2026-12-03-fr.jpg', en: 'evenements/culte-communion-2026-12-03-en.jpg' },
+      flyer: { fr: 'documents/flyer-culte-communion-2026-12-03-fr.pdf', en: 'documents/flyer-culte-communion-2026-12-03-en.pdf' }, calendar: 'evenements/culte-communion-2026-12-03.ics' },
   ],
 
   // Pour ajouter un document : déposer le PDF dans public/documents/ (et son aperçu
   // dans public/documents/apercus/), puis l'ajouter ici et son titre dans CONTENT.
   documents: [
+    { id: 'dec1-mardi-fr', category: 'flyers', lang: 'fr', format: 'A5', kb: 352, file: 'documents/flyer-culte-mardi-2026-12-01-fr.pdf', preview: 'documents/apercus/flyer-culte-mardi-2026-12-01-fr.jpg' },
+    { id: 'dec1-mardi-en', category: 'flyers', lang: 'en', format: 'A5', kb: 329, file: 'documents/flyer-culte-mardi-2026-12-01-en.pdf', preview: 'documents/apercus/flyer-culte-mardi-2026-12-01-en.jpg' },
+    { id: 'dec1-jeudi-fr', category: 'flyers', lang: 'fr', format: 'A5', kb: 366, file: 'documents/flyer-culte-communion-2026-12-03-fr.pdf', preview: 'documents/apercus/flyer-culte-communion-2026-12-03-fr.jpg' },
+    { id: 'dec1-jeudi-en', category: 'flyers', lang: 'en', format: 'A5', kb: 360, file: 'documents/flyer-culte-communion-2026-12-03-en.pdf', preview: 'documents/apercus/flyer-culte-communion-2026-12-03-en.jpg' },
     { id: 'sem24-mardi-fr', category: 'flyers', lang: 'fr', format: 'A5', kb: 351, file: 'documents/flyer-culte-mardi-2026-11-24-fr.pdf', preview: 'documents/apercus/flyer-culte-mardi-2026-11-24-fr.jpg' },
     { id: 'sem24-mardi-en', category: 'flyers', lang: 'en', format: 'A5', kb: 350, file: 'documents/flyer-culte-mardi-2026-11-24-en.pdf', preview: 'documents/apercus/flyer-culte-mardi-2026-11-24-en.jpg' },
     { id: 'sem24-jeudi-fr', category: 'flyers', lang: 'fr', format: 'A5', kb: 349, file: 'documents/flyer-culte-communion-2026-11-26-fr.pdf', preview: 'documents/apercus/flyer-culte-communion-2026-11-26-fr.jpg' },
@@ -190,25 +194,18 @@ export const CONTENT = {
       flyer: 'Télécharger le flyer', calendar: 'Ajouter à mon agenda',
       items: {
         mardi: {
-          label: 'Culte d’enseignement · Thème', top: 'Il y aura assurément', bottom: 'une fin',
-          verse: '« Car il est un avenir, et ton espérance ne sera pas anéantie. »', ref: 'Proverbes 23 : 18',
-          facts: [{ label: 'DATE', value: 'Mardi 24 novembre 2026' }, { label: 'HEURE', value: '18 h 30 (GMT+1)' }, { label: 'LIEU', value: 'Auditorium International TPCI, Quartier Irédé, Akpakpa – Cotonou' }],
-          invite: 'Car vos motifs de réjouissance sont en chemin ! Venez nombreux et invitez un ami.',
-          short: 'Mardi 24 nov. · 18 h 30', alt: 'Flyer du culte : Il y aura assurément une fin',
+          label: 'Culte de mardi · Thème', top: 'L’ancienne marmite à eau de la maison paternelle', bottom: 'sera brisée',
+          verse: '« Vous avez été rachetés de la vaine manière de vivre que vous aviez héritée de vos pères… par le sang précieux de Christ. »', ref: '1 Pierre 1 : 18-19',
+          facts: [{ label: 'DATE', value: 'Mardi 1er décembre 2026' }, { label: 'HEURE', value: '18 h 30 (GMT+1)' }, { label: 'LIEU', value: 'Auditorium International TPCI, Quartier Irédé, Akpakpa – Cotonou' }],
+          invite: 'Par le sang précieux de Christ ! Venez nombreux et invitez un ami.',
+          short: 'Mardi 1er déc. · 18 h 30', alt: 'Flyer du culte : L’ancienne marmite à eau de la maison paternelle sera brisée',
         },
         jeudi: {
-          label: 'Sainte Cène · Thème', top: 'La détresse ne surgira pas', bottom: 'une seconde fois',
-          verse: '« C’est lui qui détruit. La détresse ne paraîtra pas deux fois. »', ref: 'Nahum 1 : 9',
-          facts: [{ label: 'DATE', value: 'Jeudi 26 novembre 2026' }, { label: 'HEURE', value: '18 h 30 (GMT+1)' }, { label: 'LIEU', value: 'Auditorium International TPCI, Quartier Irédé, Akpakpa – Cotonou' }],
-          invite: 'Il y aura assurément une fin ! Venez communier à la table du Seigneur.',
-          short: 'Jeudi 26 nov. · 18 h 30', alt: 'Flyer de la Sainte Cène : Il y aura assurément une fin',
-        },
-        dimanche: {
-          label: 'Culte d’adoration · Thème', top: 'Remporter la guerre', bottom: 'contre la pauvreté',
-          verse: '« …lui qui pour vous s’est fait pauvre, de riche qu’il était, afin que par sa pauvreté vous fussiez enrichis. »', ref: '2 Corinthiens 8 : 9',
-          facts: [{ label: 'DATE', value: 'Dimanche 29 novembre 2026' }, { label: 'HEURE', value: '8 h 00 (GMT+1)' }, { label: 'LIEU', value: 'Auditorium International TPCI, Quartier Irédé, Akpakpa – Cotonou' }],
-          invite: 'Cette guerre, nous la gagnerons ! Venez nombreux et invitez un ami.',
-          short: 'Dimanche 29 nov. · 8 h 00', alt: 'Flyer du culte : Remporter la guerre contre la pauvreté',
+          label: 'Sainte Cène · Thème', top: 'La mort de', bottom: 'la racine',
+          verse: '« Déjà la cognée est mise à la racine des arbres. »', ref: 'Matthieu 3 : 10',
+          facts: [{ label: 'DATE', value: 'Jeudi 3 décembre 2026' }, { label: 'HEURE', value: '18 h 30 (GMT+1)' }, { label: 'LIEU', value: 'Auditorium International TPCI, Quartier Irédé, Akpakpa – Cotonou' }],
+          invite: 'La racine des problèmes mourra ! Venez communier à la table du Seigneur.',
+          short: 'Jeudi 3 déc. · 18 h 30', alt: 'Flyer de la Sainte Cène : La mort de la racine',
         },
       },
     },
@@ -219,6 +216,10 @@ export const CONTENT = {
       download: 'Télécharger', word: 'Word', view: 'Ouvrir', langs: { fr: 'Français', en: 'Anglais' }, sizeUnit: 'Ko',
       printTip: 'Conseil d’impression : format réel (100 %), papier ivoire ou blanc de 120 g ou plus.',
       items: {
+        'dec1-mardi-fr': { title: 'Flyer — L’ancienne marmite à eau sera brisée', desc: 'Culte de mardi 1er décembre 2026, 18 h 30 (1 Pierre 1 : 18-19).' },
+        'dec1-mardi-en': { title: 'Flyer — The Old Water Pot Shall Be Broken', desc: 'Version anglaise du flyer de mardi 1er décembre.' },
+        'dec1-jeudi-fr': { title: 'Flyer — La mort de la racine', desc: 'Sainte Cène, jeudi 3 décembre 2026, 18 h 30 (Matthieu 3 : 10).' },
+        'dec1-jeudi-en': { title: 'Flyer — The Death of the Root', desc: 'Version anglaise du flyer de la Sainte Cène du 3 décembre.' },
         'sem24-mardi-fr': { title: 'Flyer — Il y aura assurément une fin', desc: 'Culte d’enseignement, mardi 24 novembre 2026, 18 h 30 (Proverbes 23 : 18).' },
         'sem24-mardi-en': { title: 'Flyer — Surely There Will Be an End', desc: 'Version anglaise du flyer de mardi 24 novembre.' },
         'sem24-jeudi-fr': { title: 'Flyer — La détresse ne surgira pas une seconde fois', desc: 'Sainte Cène, jeudi 26 novembre 2026, 18 h 30 (Nahum 1 : 9).' },
@@ -361,25 +362,18 @@ export const CONTENT = {
       flyer: 'Download the flyer', calendar: 'Add to my calendar',
       items: {
         mardi: {
-          label: 'Teaching Service · Theme', top: 'Surely there will be', bottom: 'an end',
-          verse: '“For surely there is an end; and thine expectation shall not be cut off.”', ref: 'Proverbs 23:18',
-          facts: [{ label: 'DATE', value: 'Tuesday, 24th November 2026' }, { label: 'TIME', value: '6:30 PM (GMT+1)' }, { label: 'VENUE', value: 'TPCI International Auditorium, Irede Quarters, Akpakpa – Cotonou' }],
-          invite: 'For your congratulations are on the way! Come expectant and bring a friend.',
-          short: 'Tue 24 Nov · 6:30 PM', alt: 'Service flyer: Surely There Will Be an End',
+          label: 'Tuesday Service · Theme', top: 'The old water pot of my father’s house', bottom: 'shall be broken',
+          verse: '“Ye were not redeemed with corruptible things… from your vain conversation received by tradition from your fathers; but with the precious blood of Christ.”', ref: '1 Peter 1:18-19',
+          facts: [{ label: 'DATE', value: 'Tuesday, 1st December 2026' }, { label: 'TIME', value: '6:30 PM (GMT+1)' }, { label: 'VENUE', value: 'TPCI International Auditorium, Irede Quarters, Akpakpa – Cotonou' }],
+          invite: 'By the precious blood of Christ! Come expectant and bring a friend.',
+          short: 'Tue 1 Dec · 6:30 PM', alt: 'Service flyer: The Old Water Pot of My Father’s House Shall Be Broken',
         },
         jeudi: {
-          label: 'Holy Communion · Theme', top: 'Affliction shall not rise', bottom: 'the second time',
-          verse: '“He will make an utter end: affliction shall not rise up the second time.”', ref: 'Nahum 1:9',
-          facts: [{ label: 'DATE', value: 'Thursday, 26th November 2026' }, { label: 'TIME', value: '6:30 PM (GMT+1)' }, { label: 'VENUE', value: 'TPCI International Auditorium, Irede Quarters, Akpakpa – Cotonou' }],
-          invite: 'Surely there is an end! Come and share the Lord’s table.',
-          short: 'Thu 26 Nov · 6:30 PM', alt: 'Holy Communion flyer: Surely There Is an End',
-        },
-        dimanche: {
-          label: 'Worship Service · Theme', top: 'Winning the war', bottom: 'against poverty',
-          verse: '“…though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich.”', ref: '2 Corinthians 8:9',
-          facts: [{ label: 'DATE', value: 'Sunday, 29th November 2026' }, { label: 'TIME', value: '8:00 AM (GMT+1)' }, { label: 'VENUE', value: 'TPCI International Auditorium, Irede Quarters, Akpakpa – Cotonou' }],
-          invite: 'This war, we shall win! Come expectant and bring a friend.',
-          short: 'Sun 29 Nov · 8:00 AM', alt: 'Service flyer: Winning the War Against Poverty',
+          label: 'Holy Communion · Theme', top: 'The death of', bottom: 'the root',
+          verse: '“And now also the axe is laid unto the root of the trees.”', ref: 'Matthew 3:10',
+          facts: [{ label: 'DATE', value: 'Thursday, 3rd December 2026' }, { label: 'TIME', value: '6:30 PM (GMT+1)' }, { label: 'VENUE', value: 'TPCI International Auditorium, Irede Quarters, Akpakpa – Cotonou' }],
+          invite: 'The root of every problem shall die! Come and share the Lord’s table.',
+          short: 'Thu 3 Dec · 6:30 PM', alt: 'Holy Communion flyer: The Death of the Root',
         },
       },
     },
@@ -390,6 +384,10 @@ export const CONTENT = {
       download: 'Download', word: 'Word', view: 'Open', langs: { fr: 'French', en: 'English' }, sizeUnit: 'KB',
       printTip: 'Printing tip: actual size (100%), ivory or white paper, 120 gsm or heavier.',
       items: {
+        'dec1-mardi-fr': { title: 'Flyer — L’ancienne marmite à eau sera brisée', desc: 'French version of the Tuesday 1st December flyer.' },
+        'dec1-mardi-en': { title: 'Flyer — The Old Water Pot Shall Be Broken', desc: 'Tuesday Service, 1st December 2026, 6:30 PM (1 Peter 1:18-19).' },
+        'dec1-jeudi-fr': { title: 'Flyer — La mort de la racine', desc: 'French version of the Holy Communion flyer.' },
+        'dec1-jeudi-en': { title: 'Flyer — The Death of the Root', desc: 'Holy Communion, 3rd December 2026, 6:30 PM (Matthew 3:10).' },
         'sem24-mardi-fr': { title: 'Flyer — Il y aura assurément une fin', desc: 'French version of the Tuesday 24th November flyer.' },
         'sem24-mardi-en': { title: 'Flyer — Surely There Will Be an End', desc: 'Teaching Service, 24th November 2026, 6:30 PM (Proverbs 23:18).' },
         'sem24-jeudi-fr': { title: 'Flyer — La détresse ne surgira pas une seconde fois', desc: 'French version of the Holy Communion flyer.' },

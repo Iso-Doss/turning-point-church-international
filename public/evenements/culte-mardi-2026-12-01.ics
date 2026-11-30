@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Turning Point Church International//Cotonou//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:culte-mardi-2026-12-01@tpci-cotonou
+DTSTAMP:20261130T070000Z
+DTSTART:20261201T173000Z
+DTEND:20261201T193000Z
+SUMMARY:TPCI – L’ancienne marmite à eau de la maison paternelle sera brisée / The Old Water Pot of My Father’s House Shall Be Broken
+DESCRIPTION:Culte de mardi – Tuesday Service. 1 Pierre / 1 Peter 1:18-19.
+LOCATION:Auditorium International TPCI\, Quartier Irédé\, Akpakpa\, Cotonou\, Bénin
+END:VEVENT
+END:VCALENDAR
