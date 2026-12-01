@@ -19,7 +19,9 @@ export default function Pastor() {
       {/* Introduction */}
       <section className="section">
         <div className="container row" style={{ alignItems: 'center' }}>
-          <div className="placeholder portrait">{p.photo.toUpperCase()}</div>
+          {p.img
+            ? <img className="photo portrait" src={p.img} alt={p.title} />
+            : <div className="placeholder portrait">{p.photo.toUpperCase()}</div>}
           <div className="reveal">
             <p className="pastor-lead">{p.lead}</p>
             <div className="rule" />

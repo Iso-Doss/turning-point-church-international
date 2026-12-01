@@ -623,3 +623,6 @@ main p.story-faithful { text-align: center; margin-top: 22px; font-style: italic
 .next-also-item .when { font-family: var(--display); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #E7C68E; }
 .next-also-item .what { font-family: var(--display); font-size: 19px; line-height: 1.2; text-transform: uppercase; letter-spacing: .03em; }
 .next-also-item .lbl { font-style: italic; color: rgba(246,235,221,.7); font-size: 16px; }
+
+/* Photos réelles (remplacent les emplacements) */
+img.photo { display: block; width: 100%; object-fit: cover; object-position: 50% 18%; background: var(--ph); }

@@ -120,7 +120,9 @@ export default function Home() {
       <section className="section">
         <div className="container row" style={{ alignItems: 'center' }}>
           <div className="parallax-frame portrait">
-            <div className="placeholder parallax-fill" data-parallax="0.12">{h.pastorsPhoto.toUpperCase()}</div>
+            {h.pastorsImg
+              ? <img className="photo parallax-fill" data-parallax="0.12" src={h.pastorsImg} alt={h.pastorsTitle} loading="lazy" />
+              : <div className="placeholder parallax-fill" data-parallax="0.12">{h.pastorsPhoto.toUpperCase()}</div>}
           </div>
           <div>
             <p className="kicker">{h.pastorsKicker}</p>

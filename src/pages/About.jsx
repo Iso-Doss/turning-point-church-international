@@ -95,7 +95,9 @@ export default function About() {
           <div className="row" style={{ marginTop: 48, gap: '48px 40px' }}>
             {a.pastors.map((p) => (
               <article key={p.photo}>
-                <div className="placeholder portrait">{p.photo.toUpperCase()}</div>
+                {p.img
+                  ? <img className="photo portrait" src={p.img} alt={p.name} loading="lazy" />
+                  : <div className="placeholder portrait">{p.photo.toUpperCase()}</div>}
                 <h3 style={{ marginTop: 26, fontFamily: 'var(--display)', fontWeight: 400, fontSize: 'clamp(24px, 2.4vw, 28px)', color: 'var(--acc)' }}>{p.name}</h3>
                 <p className="italic muted" style={{ marginTop: 4 }}>{p.role}</p>
                 <div className="rule" style={{ width: 56, marginTop: 16 }} />
