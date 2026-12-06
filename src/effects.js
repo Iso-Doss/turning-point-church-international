@@ -12,6 +12,8 @@ const REVEAL_TARGETS = [
   'main .pillars > div',
   'main .dl > div',
   'main .band-inner > *',
+  'main .split-head > *',
+  '.cta-band .cta-inner > *',
   'main .page-head .container > *',
   'main .aside > div',
 ].join(',');

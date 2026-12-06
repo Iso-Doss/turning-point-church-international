@@ -43,7 +43,9 @@ function Site({ s, labels, maps, mapPh, isCotonou, reverse }) {
           <a className="btn" style={{ marginTop: 28 }} href={link(isCotonou ? L.mapsCotonou : L.mapsLome)} target="_blank" rel="noreferrer">{maps}</a>
         </div>
         <div className="site-photos">
-          <div className="placeholder">{s.photo.toUpperCase()}</div>
+          {s.img
+            ? <img className="photo" src={s.img} alt={s.city} loading="lazy" />
+            : <div className="placeholder">{s.photo.toUpperCase()}</div>}
           <div className="placeholder map">{mapPh.toUpperCase()}</div>
         </div>
       </div>

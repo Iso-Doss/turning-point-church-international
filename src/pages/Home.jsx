@@ -3,6 +3,7 @@ import { PATHS } from '../routes.js';
 import { SocialLinks } from '../components/Footer.jsx';
 import { TypeIcon } from '../components/Icons.jsx';
 import NextService from '../components/NextService.jsx';
+import PhotoCarousel from '../components/PhotoCarousel.jsx';
 
 export function MessageCard({ m, types }) {
   return (
@@ -39,7 +40,9 @@ export default function Home() {
             </div>
           </div>
           <div className="hero-media" data-parallax="-0.08">
-            <div className="placeholder tilt">{h.photo.toUpperCase()}</div>
+            {h.img
+              ? <img className="photo tilt hero-photo" src={h.img} alt={h.photo.replace(/[[\]]/g, '').split(': ').pop()} />
+              : <div className="placeholder tilt">{h.photo.toUpperCase()}</div>}
           </div>
         </div>
       </section>
@@ -73,6 +76,8 @@ export default function Home() {
         </div>
       </section>
 
+      <PhotoCarousel />
+
       <section>
         <div className="container" style={{ paddingBottom: 'clamp(64px, 9vw, 112px)' }}>
           <div className="event">
@@ -102,7 +107,9 @@ export default function Home() {
             {h.sites.map((s) => (
               <article key={s.city} className="card site-card" style={{ flexBasis: 400 }}>
                 <div className="parallax-frame site-photo">
-                  <div className="placeholder parallax-fill" data-parallax="0.1">{s.photo.toUpperCase()}</div>
+                  {s.img
+                    ? <img className="photo parallax-fill" data-parallax="0.1" src={s.img} alt={s.city} loading="lazy" />
+                    : <div className="placeholder parallax-fill" data-parallax="0.1">{s.photo.toUpperCase()}</div>}
                 </div>
                 <div className="card-body" style={{ padding: 28 }}>
                   <div className="fact-label" style={{ fontSize: 12 }}>{s.country}</div>

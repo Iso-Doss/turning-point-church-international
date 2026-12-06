@@ -1,7 +1,7 @@
 // Bande défilante au-dessus de l'en-tête : le nom de l'église en boucle.
 // Le contenu est doublé pour que la boucle soit continue (translateX de -50 %).
 // Décorative : le nom est déjà lu dans l'en-tête, donc masquée aux lecteurs d'écran.
-const ITEM = ['TURNING POINT CHURCH INTERNATIONAL', 'COTONOU · LOMÉ'];
+const ITEM = ['TURNING POINT CHURCH INTERNATIONAL', 'COTONOU · LOMÉ', 'THE WORD · THE POWER · THE NATIONS'];
 
 function Run() {
   return (

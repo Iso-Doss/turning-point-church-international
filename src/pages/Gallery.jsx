@@ -10,7 +10,7 @@ const Chevron = ({ dir }) => (
   </svg>
 );
 
-function Photo({ item, lang, emptyText }) {
+export function Photo({ item, lang, emptyText }) {
   const src = typeof item.src === 'object' ? item.src?.[lang] : item.src;
   if (src) return <img src={src} alt={item.caption[lang]} loading="lazy" />;
   return (
@@ -24,7 +24,7 @@ function Photo({ item, lang, emptyText }) {
 }
 
 // Visionneuse plein écran : flèches gauche/droite, Échap pour fermer.
-function Lightbox({ items, index, setIndex, onClose, g, lang }) {
+export function Lightbox({ items, index, setIndex, onClose, g, lang }) {
   const closeRef = useRef(null);
   const item = items[index];
   const go = (d) => setIndex((index + d + items.length) % items.length);

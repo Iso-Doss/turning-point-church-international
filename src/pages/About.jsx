@@ -26,7 +26,9 @@ export default function About() {
             <p style={{ marginTop: 22 }}>{a.storyText}</p>
             <p style={{ marginTop: 18 }}>{a.storyPh}</p>
           </div>
-          <div className="placeholder" style={{ height: 'clamp(280px, 34vw, 440px)' }}>{a.storyPhoto.toUpperCase()}</div>
+          {a.storyImg
+            ? <img className="photo" style={{ height: 'clamp(280px, 34vw, 440px)' }} src={a.storyImg} alt="" loading="lazy" />
+            : <div className="placeholder" style={{ height: 'clamp(280px, 34vw, 440px)' }}>{a.storyPhoto.toUpperCase()}</div>}
         </div>
       </section>
 

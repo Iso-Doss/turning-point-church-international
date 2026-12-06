@@ -19,7 +19,20 @@ export function SocialLinks({ className = 'social' }) {
 
 export default function Footer() {
   const { t } = usePrefs();
+  const u = t.ui;
   return (
+    <>
+    <section className="cta-band">
+      <div className="container cta-inner">
+        <p className="kicker">{u.ctaKicker}</p>
+        <h2>{u.ctaTitle} <em>{u.ctaTitleEm}</em></h2>
+        <p className="cta-text">{u.ctaText}</p>
+        <div className="btns" style={{ justifyContent: 'center' }}>
+          <a className="btn btn-gold" href={PATHS.services}>{u.ctaBtn1}</a>
+          <a className="btn btn-outline-light" href={PATHS.contact}>{u.ctaBtn2}</a>
+        </div>
+      </div>
+    </section>
     <footer className="footer">
       <div className="container footer-inner">
         <div className="footer-cols">
@@ -29,6 +42,7 @@ export default function Footer() {
               TURNING POINT CHURCH INTERNATIONAL
             </p>
             <p className="italic" style={{ marginTop: 6, color: 'var(--hg)' }}>Where Leaders Are Made and Nations Are Turned</p>
+            <p className="devise">{u.devise}</p>
             <div style={{ marginTop: 20 }}><SocialLinks /></div>
           </div>
           <div>
@@ -54,5 +68,6 @@ export default function Footer() {
         <div className="footer-bottom">{t.ui.copyright}</div>
       </div>
     </footer>
+    </>
   );
 }
