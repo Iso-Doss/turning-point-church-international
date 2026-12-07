@@ -6,7 +6,8 @@ export const GROUPS = [
     title: { fr: 'Version retenue', en: 'Chosen version' },
     intro: { fr: 'Le modèle D « L’assemblée », avec le thème « Mon année d’exemption surnaturelle », l’écriture d’ancrage (Exode 8 : 22-23) et la confession 2027.', en: 'Design D “The congregation”, with the theme “My Year of Supernatural Exemption”, the anchor scripture (Exodus 8:22-23) and the 2027 confession.' },
     items: [
-      { key: 'retenu', name: { fr: 'Calendrier 2027 · version finale', en: '2027 calendar · final version' }, desc: { fr: 'À imprimer en A3 (297 × 420 mm).', en: 'To print in A3 (297 × 420 mm).' } },
+      { key: 'retenu', name: { fr: 'Version 1 · le Pasteur à la chaire', en: 'Version 1 · the Pastor at the pulpit' }, desc: { fr: 'Photo d’en-tête : le Pasteur Silas Okechukwu prêche. À imprimer en A3 (297 × 420 mm).', en: 'Header photo: Pastor Silas Okechukwu preaching. To print in A3 (297 × 420 mm).' } },
+      { key: 'retenu-assemblee', name: { fr: 'Version 2 · l’autel et l’assemblée', en: 'Version 2 · the altar and the congregation' }, desc: { fr: 'Photo d’en-tête : la Pasteure Judith Okechukwu à l’autel, devant l’assemblée. À imprimer en A3 (297 × 420 mm).', en: 'Header photo: Pastor Mrs. Judith Okechukwu at the altar, before the congregation. To print in A3 (297 × 420 mm).' } },
     ],
   },
   {
