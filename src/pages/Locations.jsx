@@ -2,6 +2,7 @@ import { usePrefs } from '../prefs.jsx';
 import { PATHS } from '../routes.js';
 import { CHURCH } from '../content.js';
 import { link } from '../components/Footer.jsx';
+import MapEmbed from '../components/MapEmbed.jsx';
 
 function Site({ s, labels, maps, mapPh, isCotonou, reverse }) {
   const L = CHURCH.links;
@@ -43,10 +44,8 @@ function Site({ s, labels, maps, mapPh, isCotonou, reverse }) {
           <a className="btn" style={{ marginTop: 28 }} href={link(isCotonou ? L.mapsCotonou : L.mapsLome)} target="_blank" rel="noreferrer">{maps}</a>
         </div>
         <div className="site-photos">
-          {s.img
-            ? <img className="photo" src={s.img} alt={s.city} loading="lazy" />
-            : <div className="placeholder">{s.photo.toUpperCase()}</div>}
-          <div className="placeholder map">{mapPh.toUpperCase()}</div>
+          {s.img && <img className="photo" src={s.img} alt={s.city} loading="lazy" />}
+          <MapEmbed geo={s.geo} title={`${s.city} — Google Maps`} className={s.img ? '' : 'map-tall'} />
         </div>
       </div>
     </section>

@@ -674,3 +674,16 @@ img.photo { display: block; width: 100%; object-fit: cover; object-position: 50%
 .title.reveal, .cta-band h2.reveal { filter: blur(10px); transition: opacity .9s var(--ease), transform .9s var(--ease), filter 1s var(--ease); }
 .title.reveal.in, .cta-band h2.reveal.in { filter: none; }
 @media (prefers-reduced-motion: reduce) { .title.reveal, .cta-band h2.reveal { filter: none; } }
+
+/* Cartes Google Maps intégrées */
+.map-embed { display: block; width: 100%; height: clamp(220px, 24vw, 300px); border: 1px solid var(--ln); background: var(--alt); }
+.map-embed.map-tall { height: clamp(320px, 38vw, 480px); }
+.site-photo .map-embed.site-map { height: 100%; border: 0; }
+
+/* Pagination de la galerie */
+.pager { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 40px; }
+.pager-nums { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.pager button { font: inherit; font-size: 14px; letter-spacing: .08em; min-width: 42px; height: 42px; padding: 0 12px; border: 1px solid var(--ln); background: transparent; color: inherit; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.pager button:hover:not(:disabled) { border-color: var(--acc); color: var(--acc); }
+.pager button[aria-current="page"] { background: var(--acc); border-color: var(--acc); color: var(--bg); }
+.pager button:disabled { opacity: .35; cursor: default; }

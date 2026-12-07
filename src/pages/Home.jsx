@@ -3,6 +3,7 @@ import { PATHS } from '../routes.js';
 import { SocialLinks } from '../components/Footer.jsx';
 import { TypeIcon } from '../components/Icons.jsx';
 import NextService from '../components/NextService.jsx';
+import MapEmbed from '../components/MapEmbed.jsx';
 import PhotoCarousel from '../components/PhotoCarousel.jsx';
 
 export function MessageCard({ m, types }) {
@@ -109,7 +110,9 @@ export default function Home() {
                 <div className="parallax-frame site-photo">
                   {s.img
                     ? <img className="photo parallax-fill" data-parallax="0.1" src={s.img} alt={s.city} loading="lazy" />
-                    : <div className="placeholder parallax-fill" data-parallax="0.1">{s.photo.toUpperCase()}</div>}
+                    : s.geo
+                      ? <MapEmbed geo={s.geo} title={s.city} className="site-map" interactive={false} />
+                      : <div className="placeholder parallax-fill" data-parallax="0.1">{s.photo.toUpperCase()}</div>}
                 </div>
                 <div className="card-body" style={{ padding: 28 }}>
                   <div className="fact-label" style={{ fontSize: 12 }}>{s.country}</div>

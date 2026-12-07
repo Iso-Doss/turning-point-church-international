@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { usePrefs } from '../prefs.jsx';
 import { CHURCH } from '../content.js';
+
+const PER = 12; // photos par page
 import { Close, Facebook } from '../components/Icons.jsx';
 
 const Chevron = ({ dir }) => (
@@ -74,7 +76,14 @@ export default function Gallery() {
   const g = t.gallery;
   const [album, setAlbum] = useState('tous');
   const [open, setOpen] = useState(null);
+  const [page, setPage] = useState(0);
   const items = CHURCH.gallery.filter((p) => album === 'tous' || p.album === album);
+  const pages = Math.max(1, Math.ceil(items.length / PER));
+  const shown = items.slice(page * PER, page * PER + PER);
+  const goPage = (n) => {
+    setPage(n);
+    document.getElementById('galerie-grille')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   return (
     <>
@@ -90,18 +99,30 @@ export default function Gallery() {
         <div className="container">
           <div className="filters" role="group" aria-label={g.filterLabel} style={{ justifyContent: 'center' }}>
             {Object.keys(g.albums).map((k) => (
-              <button key={k} type="button" aria-pressed={album === k} onClick={() => setAlbum(k)}>{g.albums[k]}</button>
+              <button key={k} type="button" aria-pressed={album === k} onClick={() => { setAlbum(k); setPage(0); }}>{g.albums[k]}</button>
             ))}
           </div>
 
-          <div className="gallery cards-swap" key={album}>
-            {items.map((item, i) => (
-              <button key={`${album}-${i}`} type="button" className={`tile tile-${i % 5}`} onClick={() => setOpen(i)} aria-label={`${g.open} : ${item.caption[lang]}`}>
+          <div id="galerie-grille" className="gallery cards-swap" key={`${album}-${page}`}>
+            {shown.map((item, i) => (
+              <button key={`${album}-${page}-${i}`} type="button" className={`tile tile-${i % 5}`} onClick={() => setOpen(page * PER + i)} aria-label={`${g.open} : ${item.caption[lang]}`}>
                 <Photo item={item} lang={lang} emptyText={g.empty} />
                 <span className="tile-caption">{item.caption[lang]}</span>
               </button>
             ))}
           </div>
+
+          {pages > 1 && (
+            <nav className="pager" aria-label={g.pagerLabel}>
+              <button type="button" className="pager-arrow" disabled={page === 0} onClick={() => goPage(page - 1)}>← {g.pagePrev}</button>
+              <div className="pager-nums">
+                {Array.from({ length: pages }, (_, n) => (
+                  <button key={n} type="button" aria-current={n === page ? 'page' : undefined} aria-label={`${g.pagerLabel} ${n + 1}`} onClick={() => goPage(n)}>{n + 1}</button>
+                ))}
+              </div>
+              <button type="button" className="pager-arrow" disabled={page === pages - 1} onClick={() => goPage(page + 1)}>{g.pageNext} →</button>
+            </nav>
+          )}
 
           <div className="center" style={{ marginTop: 48 }}>
             <p className="muted">{g.followText}</p>
