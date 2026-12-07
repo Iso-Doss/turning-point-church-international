@@ -2,8 +2,16 @@
 // Fichiers dans public/calendriers-2027/ : <clé>-<fr|en>.webp (aperçu) et <clé>-<fr|en>-A3.pdf (impression).
 export const GROUPS = [
   {
+    id: 'retenu',
+    title: { fr: 'Version retenue', en: 'Chosen version' },
+    intro: { fr: 'Le modèle D « L’assemblée », avec le thème « Mon année d’exemption surnaturelle », l’écriture d’ancrage (Exode 8 : 22-23) et la confession 2027.', en: 'Design D “The congregation”, with the theme “My Year of Supernatural Exemption”, the anchor scripture (Exodus 8:22-23) and the 2027 confession.' },
+    items: [
+      { key: 'retenu', name: { fr: 'Calendrier 2027 · version finale', en: '2027 calendar · final version' }, desc: { fr: 'À imprimer en A3 (297 × 420 mm).', en: 'To print in A3 (297 × 420 mm).' } },
+    ],
+  },
+  {
     id: 'epure',
-    title: { fr: 'Épurés, selon la charte graphique', en: 'Minimal, following the brand guidelines' },
+    title: { fr: 'Autres propositions · épurées, selon la charte graphique', en: 'Other proposals · minimal, following the brand guidelines' },
     intro: { fr: 'Seulement le Pasteur Silas et la Pasteure Judith Okechukwu, sans photo de l’église. Couleurs, polices et règles de la charte.', en: 'Only Pastor Silas and Pastor Mrs. Judith Okechukwu, no church photos. Brand colours, typefaces and rules.' },
     items: [
       { key: 'epure-1', name: { fr: '1 · Ivoire', en: '1 · Ivory' }, desc: { fr: 'Fond crème, filet or, les pasteurs de part et d’autre de 2027.', en: 'Cream background, gold rule, the pastors on either side of 2027.' } },
