@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { usePrefs } from '../prefs.jsx';
 import { CHURCH } from '../content.js';
+import { PATHS } from '../routes.js';
 
 const DownloadIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -27,6 +28,10 @@ export default function Documents() {
           <p className="kicker">{d.kicker}</p>
           <h1 className="page-title">{d.title}</h1>
           <p className="lead">{d.intro}</p>
+          <div className="doc-callout">
+            <span><strong>{t.nav.calendars}</strong> · {lang === 'fr' ? 'toutes les propositions du calendrier, en aperçu et en PDF A3.' : 'all the calendar proposals, as previews and A3 PDFs.'}</span>
+            <a className="btn" href={PATHS.calendars}>{lang === 'fr' ? 'Voir les propositions' : 'See the proposals'}</a>
+          </div>
         </div>
       </section>
 

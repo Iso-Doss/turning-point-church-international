@@ -687,3 +687,11 @@ img.photo { display: block; width: 100%; object-fit: cover; object-position: 50%
 .pager button:hover:not(:disabled) { border-color: var(--acc); color: var(--acc); }
 .pager button[aria-current="page"] { background: var(--acc); border-color: var(--acc); color: var(--bg); }
 .pager button:disabled { opacity: .35; cursor: default; }
+
+/* Propositions de calendrier 2027 */
+.cal-card .cal-preview { height: 420px; }
+.cal-card .cal-preview img { box-shadow: none; border: 1px solid var(--ln); }
+.cal-card:hover .cal-preview img { box-shadow: none; }
+.cal-lang { cursor: pointer; background: transparent; font: inherit; font-family: var(--display); font-size: 10.5px; letter-spacing: .16em; }
+.cal-lang.on { background: var(--acc); border-color: var(--acc); color: var(--bg); }
+.doc-callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 28px; padding: 20px 24px; border: 1px solid var(--gl); background: var(--alt); }

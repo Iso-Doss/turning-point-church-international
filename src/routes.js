@@ -9,6 +9,7 @@ export const PATHS = {
   contact: '#/contact',
   brand: '#/charte',
   pastor: '#/pasteur',
+  calendars: '#/calendriers-2027',
 };
 
 export function routeFromHash() {

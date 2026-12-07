@@ -15,8 +15,9 @@ import Gallery from './pages/Gallery.jsx';
 import Documents from './pages/Documents.jsx';
 import Brand from './pages/Brand.jsx';
 import Pastor from './pages/Pastor.jsx';
+import Calendars from './pages/Calendars.jsx';
 
-const PAGES = { home: Home, about: About, locations: Locations, services: Services, gallery: Gallery, documents: Documents, contact: Contact, brand: Brand, pastor: Pastor };
+const PAGES = { home: Home, about: About, locations: Locations, services: Services, gallery: Gallery, documents: Documents, contact: Contact, brand: Brand, pastor: Pastor, calendars: Calendars };
 
 export default function App() {
   const [route, setRoute] = useState(routeFromHash);
