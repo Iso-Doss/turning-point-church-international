@@ -6,7 +6,7 @@ import { Lightbox } from '../pages/Gallery.jsx';
 
 // Carrousel de photos (accueil) : défilement horizontal avec flèches, barre de progression,
 // clic pour agrandir dans la visionneuse de la Galerie. Au doigt, on fait glisser la bande.
-const PHOTOS = CHURCH.gallery.filter((p) => typeof p.src === 'string' && p.src.startsWith('galerie/')).slice(0, 24); // les 24 premières : photos HD de l’action de grâce 2025
+const PHOTOS = CHURCH.gallery.filter((p) => typeof p.src === 'string' && p.src.startsWith('galerie/')).slice(0, 24); // les 24 premières : sélection de l’action de grâce 2026 (voir content.js)
 
 export default function PhotoCarousel() {
   const { t, lang } = usePrefs();

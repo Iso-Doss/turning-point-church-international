@@ -95,7 +95,7 @@ export default function Home() {
                 </div>
               ))}
             </div>
-            <a className="btn" href={PATHS.services}>{h.eventCta}</a>
+            <a className="btn" href={h.eventHref || PATHS.services}>{h.eventCta}</a>
           </div>
         </div>
       </section>
