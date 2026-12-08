@@ -13,11 +13,14 @@ export const GROUPS = [
   {
     id: 'nouvelles',
     title: { fr: 'Nouvelles propositions · avec les textes 2027', en: 'New proposals · with the 2027 texts' },
-    intro: { fr: 'Trois nouvelles mises en page selon la charte, avec le thème, l’écriture d’ancrage et la confession 2027.', en: 'Three new layouts following the brand guidelines, with the 2027 theme, anchor scripture and confession.' },
+    intro: { fr: 'Nouvelles mises en page selon la charte, avec le thème, l’écriture d’ancrage et la confession 2027.', en: 'New layouts following the brand guidelines, with the 2027 theme, anchor scripture and confession.' },
     items: [
       { key: 'f', name: { fr: 'F · Diptyque', en: 'F · Diptych' }, desc: { fr: 'Colonne bordeaux avec le couple pastoral, le verset et la confession ; les 12 mois sur fond crème.', en: 'Burgundy column with the pastoral couple, scripture and confession; the 12 months on cream.' } },
       { key: 'g', name: { fr: 'G · Grand titre', en: 'G · Big title' }, desc: { fr: 'Un 2027 géant, le couple pastoral posé devant les chiffres, mois séparés par des filets.', en: 'A giant 2027 with the pastoral couple in front of the numbers, months divided by fine rules.' } },
       { key: 'h', name: { fr: 'H · Nuit & or', en: 'H · Night & gold' }, desc: { fr: 'Fond nuit, le Pasteur à la chaire en tête, portraits en cadres dorés, tout en or et crème.', en: 'Night background, the Pastor at the pulpit at the top, gold-framed portraits, all in gold and cream.' } },
+      { key: 'i', name: { fr: 'I · Linéaire', en: 'I · Linear' }, desc: { fr: 'Les 12 mois en bandes horizontales, jour après jour ; en-tête bordeaux avec le couple pastoral.', en: 'The 12 months as horizontal strips, day by day; burgundy header with the pastoral couple.' } },
+      { key: 'j', name: { fr: 'J · Deux couleurs', en: 'J · Two colours' }, desc: { fr: 'En-tête coupé en deux : bordeaux pour le Pasteur, or pour la Pasteure, 2027 à cheval sur les deux.', en: 'Split header: burgundy for the Pastor, gold for the Pastor’s wife, 2027 across both.' } },
+      { key: 'k', name: { fr: 'K · Magazine', en: 'K · Magazine' }, desc: { fr: 'Comme une couverture de revue : grand titre, couple pastoral à la une, mois sur 6 colonnes.', en: 'Like a magazine cover: large masthead, the pastoral couple on the cover, months in 6 columns.' } },
     ],
   },
   {
