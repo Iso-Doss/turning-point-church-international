@@ -11,6 +11,16 @@ export const GROUPS = [
     ],
   },
   {
+    id: 'nouvelles',
+    title: { fr: 'Nouvelles propositions · avec les textes 2027', en: 'New proposals · with the 2027 texts' },
+    intro: { fr: 'Trois nouvelles mises en page selon la charte, avec le thème, l’écriture d’ancrage et la confession 2027.', en: 'Three new layouts following the brand guidelines, with the 2027 theme, anchor scripture and confession.' },
+    items: [
+      { key: 'f', name: { fr: 'F · Diptyque', en: 'F · Diptych' }, desc: { fr: 'Colonne bordeaux avec le couple pastoral, le verset et la confession ; les 12 mois sur fond crème.', en: 'Burgundy column with the pastoral couple, scripture and confession; the 12 months on cream.' } },
+      { key: 'g', name: { fr: 'G · Grand titre', en: 'G · Big title' }, desc: { fr: 'Un 2027 géant, le couple pastoral posé devant les chiffres, mois séparés par des filets.', en: 'A giant 2027 with the pastoral couple in front of the numbers, months divided by fine rules.' } },
+      { key: 'h', name: { fr: 'H · Nuit & or', en: 'H · Night & gold' }, desc: { fr: 'Fond nuit, le Pasteur à la chaire en tête, portraits en cadres dorés, tout en or et crème.', en: 'Night background, the Pastor at the pulpit at the top, gold-framed portraits, all in gold and cream.' } },
+    ],
+  },
+  {
     id: 'epure',
     title: { fr: 'Autres propositions · épurées, selon la charte graphique', en: 'Other proposals · minimal, following the brand guidelines' },
     intro: { fr: 'Seulement le Pasteur Silas et la Pasteure Judith Okechukwu, sans photo de l’église. Couleurs, polices et règles de la charte.', en: 'Only Pastor Silas and Pastor Mrs. Judith Okechukwu, no church photos. Brand colours, typefaces and rules.' },
